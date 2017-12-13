@@ -1,5 +1,5 @@
 # Welcome to the Bob Jones University Society Elections Application wiki! 
-This is a project among 3 geeks at BJU to create a better voting system in societies than just simply raising hands and counting one by one. With this app, built using Django, we are able to have everyone in the society submit an electronic vote for the candidate and display live results. This will be added to and updated as needed.
+This is a project by 3 geeks at BJU to create a better voting system in societies than just simply raising hands and counting one by one. With this app, built using Django, we are able to have everyone in the society submit an electronic vote for the candidate and display live results. This wiki will be added to and updated as needed.
 
 ## Goals:
 * Create an effective voting method for students at the university
