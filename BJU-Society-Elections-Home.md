@@ -2,7 +2,10 @@
 This is a project among 3 geeks at BJU to create a better voting system in societies than just simply raising hands and counting one by one. With this app, built using Django, we are able to have everyone in the society submit an electronic vote for the candidate and display live results. This will be added to and updated as needed.
 
 ## Goals:
-### Create an effective voting method for students at the university
-### Enable voting from mobile and laptop devices for each student, and manually add votes if needed
-### Interface with a database that contains information on the current and future officers
-### Eventually use the design for the whole school
+#### Create an effective voting method for students at the university
+#### Enable voting from mobile and laptop devices for each student, and manually add votes if needed
+#### Interface with a database that contains information on the current and future officers
+#### Eventually use the design for the whole school
+
+## Project requires:
+#### pip3 install django
