@@ -7,6 +7,10 @@ This is a project by 3 geeks at BJU to create a better voting system in societie
 * Interface with a database that contains information on the current and future officers
 * Eventually use the design for the whole school
 
+## Assumptions:
+* To run this program on your computer it is assumed you are on a linux machine or have bash on ubuntu on windows. python 3 should be installed, as well as git
+
 ## Project requires:
-* run `pip3 install django` using bash on ubuntu on windows 
+* run `sudo pip3 install django` using bash on ubuntu on windows 
 * install postgresql from [here](https://www.postgresql.org/download/)
+* run `sudo pip3 install psycopg2` for any errors received when trying to connect to the postgresql database
