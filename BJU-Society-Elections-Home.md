@@ -8,7 +8,7 @@ This is a project by 3 geeks at BJU to create a better voting system in societie
 * Eventually use the design for the whole school
 
 ## Assumptions:
-* To run this program on your computer it is assumed you are on a linux machine or have bash on ubuntu on windows. python 3 should be installed, as well as git
+* To run this program on your computer it is assumed you are on a linux machine or have bash on ubuntu on windows. python 3 should be installed, as well as pip3
 
 ## Project requires:
 * run `sudo pip3 install django` using bash on ubuntu on windows 
