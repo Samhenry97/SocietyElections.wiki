@@ -14,9 +14,10 @@ This is a project by 3 geeks at BJU to create a better voting system in societie
 * run `sudo pip3 install django` using bash on ubuntu on windows 
 * install postgresql from [here](https://www.postgresql.org/download/)
 * run `sudo pip3 install psycopg2` for any errors received when trying to connect to the postgresql database
-* edit the ~/.bashrc file to include the following environment variable export commands:
+* edit the ~/.bashrc file (after running `chmod x+wrx .bashrc`) to include the following environment variable export commands:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>`export DATABASE_NAME = "yourdatabase"`
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>`export DATABASE_USER = "yourdatabaseusername"`
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>`export DATABASE_PASSWORD = "yourdatabasepassword"`
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>`export DATABASE_HOST = "yourhost"` (for testing, using 127.0.0.1)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>`export DATABASE_PORT = "yourport"` (postgres usually uses 5432)
+* If the previous step does not work, try the ~/.profile file with the same commands, or manually enter these values into either the code or the shell using `DATABASE_NAME = "yourdatabase"` followed by `export DATABASE_NAME`
