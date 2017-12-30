@@ -15,8 +15,8 @@ This is a project by 3 geeks at BJU to create a better voting system in societie
 * install postgresql from [here](https://www.postgresql.org/download/)
 * run `sudo pip3 install psycopg2` for any errors received when trying to connect to the postgresql database
 * edit the ~/.bashrc file to include the following environment variable export commands:
-** `export DATABASE_NAME = "yourdatabase"`
-** `export DATABASE_USER = "yourdatabaseusername"`
-** `export DATABASE_PASSWORD = "yourdatabasepassword"`
-** `export DATABASE_HOST = "yourhost"` (for testing, using 127.0.0.1)
-** `export DATABASE_PORT = "yourport"` (postgres usually uses 5432)
+⋅⋅⋅* `export DATABASE_NAME = "yourdatabase"`
+⋅⋅⋅* `export DATABASE_USER = "yourdatabaseusername"`
+⋅⋅⋅* `export DATABASE_PASSWORD = "yourdatabasepassword"`
+⋅⋅⋅* `export DATABASE_HOST = "yourhost"` (for testing, using 127.0.0.1)
+⋅⋅⋅* `export DATABASE_PORT = "yourport"` (postgres usually uses 5432)
